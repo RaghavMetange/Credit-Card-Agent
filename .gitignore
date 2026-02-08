@@ -1,0 +1,21 @@
+# --- System Files ---
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# --- Environment & Secrets ---
+.env
+.venv/
+venv/
+env/
+
+# --- Data (Keep heavy CSVs local) ---
+data/
+*.csv
+*.pkl
+*.joblib
+
+# --- IDE Settings ---
+.vscode/
+.idea/
